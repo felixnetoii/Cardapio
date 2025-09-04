@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio do Seu Restaurante</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #333;
+            text-align: center;
+        }
+        .categoria {
+            margin-top: 30px;
+        }
+        .item {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px dashed #ccc;
+            padding: 10px 0;
+        }
+        .item-nome {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Nome do Seu Boteco / Restaurante</h1>
+
+        <div class="categoria">
+            <h2>Porções</h2>
+            <div class="item">
+                <span class="item-nome">Batata Frita com Cheddar e Bacon</span>
+                <span>R$ 35,00</span>
+            </div>
+            <div class="item">
+                <span class="item-nome">Frango a Passarinho</span>
+                <span>R$ 40,00</span>
+            </div>
+        </div>
+
+        <div class="categoria">
+            <h2>Bebidas</h2>
+            <div class="item">
+                <span class="item-nome">Refrigerante Lata</span>
+                <span>R$ 6,00</span>
+            </div>
+            <div class="item">
+                <span class="item-nome">Cerveja Long Neck</span>
+                <span>R$ 10,00</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
